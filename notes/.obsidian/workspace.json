@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "algorithms/lost cow algorithm.md",
+                "file": "algorithms/2D prefix sum.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "lost cow algorithm"
+              "title": "2D prefix sum"
             }
           }
         ]
@@ -190,9 +190,12 @@
   },
   "active": "a9a40649e32acfc4",
   "lastOpenFiles": [
+    "Pasted image 20261212191010.png",
+    "Pasted image 20261212190721.png",
+    "algorithms/lost cow algorithm.md",
+    "algorithms/2D prefix sum.md",
     "algorithms/lost cow algorithm.md~",
     "lost cow algorithm.md",
-    "algorithms/lost cow algorithm.md",
     "algorithms"
   ]
 }
