@@ -10,37 +10,32 @@ void fast_io() {
 	cin.tie(nullptr);
 	(void)freopen("outofplace.in","r",stdin);
 	(void)freopen("outofplace.out","w",stdout);
+//	#ifndef ONLINE_JUDGE
+//	(void)freopen("input.txt","r",stdin);
+//	#endif
 }
 
 void solve() {
 	int n; cin >> n;
 	v(int) vec(n);
-	for (int i = 0; i < n; ++i) {
+	int last = -1;
+
+	for (int i = 0; i < n; ++i)
 		cin >> vec[i];
-	}
 
-	int bes = 0;
-	for (int i = 1; i < vec.size(); ++i) {
-		if (vec[i] < vec[i-1]) {
-			bes = i;
-			break;
+	v(int) cpy = vec;
+	sort(cpy.begin(),cpy.end());
+
+	int f = -1;
+	int l = -1;
+
+	for (int i = 0; i < n and f != -1 and l != -1; ++i) {
+		if (vec[i] != cpy[i]) {
+			if (i == 0) f = i;
+			else if (vec[i-1] != cpy[i-1])
 		}
 	}
 
-	unordered_map<int,bool> found;
-
-	int dis = 0;
-	for (int i = 0; i < vec.size(); ++i) {
-		if (found[i]) {
-			dis++;
-			continue;
-		}
-		found[i] = true;
-		if (vec[i] <= vec[bes] and vec[i+1] > vec[bes]) {
-			cout << bes - i - 1 + dis << endl;
-			return;
-		}
-	}
 }
 
 signed main() {
