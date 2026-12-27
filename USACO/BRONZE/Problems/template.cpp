@@ -2,8 +2,8 @@
 using namespace std;
 
 #define int long long
-#define endl '\n'
 #define v(i) vector<i>
+#define endl '\n'
 
 void fast_io() {
 	ios_base::sync_with_stdio(false);
@@ -11,10 +11,6 @@ void fast_io() {
 	#ifndef ONLINE_JUDGE
 	(void)freopen("input.txt","r",stdin);
 	#endif
-}
-
-void dfs(int src, vector<bool>& found) {
-
 }
 
 void solve() {
