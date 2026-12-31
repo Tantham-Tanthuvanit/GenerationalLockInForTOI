@@ -8,22 +8,33 @@ using namespace std;
 void fast_io() {
 	ios_base::sync_with_stdio(false);
 	cin.tie(nullptr);
-	#ifndef ONLINE_JUDGE
-	(void)freopen("../input.txt","r",stdin);
-	#endif
+	(void)freopen("div7.in","r",stdin);
+	(void)freopen("div7.out","w",stdout);
 }
 
 void solve() {
 	int n; cin >> n;
 	int sum = 0;
 	int ans = 0;
-	unordered_map<int,pair<int,int>> freq;
-	freq[0].first++;
+	// store first occurance of mod 7;
+	unordered_map<int,int> freq;
+	freq[0] = -1;
+
+	// pref[r] mod 7 = pref[l] mod 7
 
 	for (int i = 0; i < n; ++i) {
 		int x; cin >> x;
 		sum += x;
+
+
+		if (!freq.count(sum % 7)) {
+			freq[sum % 7] = i;
+		} else {
+			ans = max(i - freq[sum % 7], ans);
+		}
 	}
+
+	cout << ans << endl;
 }
 
 signed main() {
